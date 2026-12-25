@@ -1,0 +1,258 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                     FIRE EMBLEM: DRAGÃO DAS SOMBRAS
+                       Fire Emblem: Shadow Dragon
+                    tradução para o português do Brasil
+                              versão 0.9.0
+                         24 de dezembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Fire Emblem: Shadow Dragon (no Japão, Fire Emblem: Shin
+                    Ankoku Ryuu to Hikari no Tsurugi, 新・暗黒竜と光の剣)
+  Plataforma ...... Nintendo DS
+  Produção ........ Intelligent Systems; publicado pela Nintendo (2008)
+  Gênero .......... RPG tático
+  Versão base ..... Fire Emblem: Shadow Dragon (USA)
+
+  Cem anos depois de cair pelas mãos de um jovem de Altea, Medeus, o Dragão
+  das Sombras, está de volta. Marth, o príncipe de Altea, perde o reino e
+  foge para a ilha de Talys. É dali que ele parte para retomar sua terra.
+
+  É a nova versão do primeiro Fire Emblem, lançado em 1990 para o Famicom.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo está em português, 2.273 mensagens:
+
+    - prólogo, capítulos, capítulos extras, casas, lojas e finais dos
+      personagens;
+    - tutoriais, menus, itens, armas, magias, classes e descrições;
+    - os gráficos com texto, em 502 arquivos: tela-título, menus, títulos
+      de capítulo, faixas de turno, combate, "Novo nível!", apresentação
+      das classes, cartões do Guia, conexão, Fim de Jogo e Fim.
+
+  A fonte do jogo ganhou ã, õ, Ã e Õ, que ela não tinha.
+
+  A tradução é nova, feita do zero, sobre a versão americana. O texto foi
+  conferido contra o roteiro japonês e o inglês, com o do jogo original de
+  Famicom como apoio. Nenhum texto, fonte ou gráfico de traduções
+  anteriores foi usado.
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  A ROM americana original, sem nenhum patch:
+
+    Fire Emblem: Shadow Dragon (USA)
+    Arquivo .nds, 67.108.864 bytes (64 MiB)
+      CRC32 : FED8157C
+      MD5   : 3f2a22a9949df0f65e4b886089c2395b
+      SHA-1 : 7b7b307ef819ac31a7b71aed2e8e47ff23c1765e
+
+  Confira o seu arquivo antes de aplicar (por exemplo, no site
+  https://www.romhacking.net/hash/ ou com qualquer programa de checksum). Se
+  o CRC32 for outro, o patch não vai funcionar. ROM "trimmed" (cortada)
+  também não serve.
+
+  As ROMs europeia e japonesa NÃO servem. Se a ROM estiver em .zip ou .7z,
+  extraia o .nds antes.
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  Arquivo: Fire Emblem - Shadow Dragon (USA) [PT-BR v0.9.0] (Setor 16).bps
+
+    - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+      Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
+      em "Apply patch". O site baixa a ROM traduzida.
+    - Flips (Floating IPS), em qualquer sistema: "Apply Patch", escolha o
+      .bps, a ROM original e onde salvar a traduzida.
+
+  Depois de aplicar, a ROM traduzida deve ter:
+
+      Tamanho : 67.108.864 bytes
+      CRC32   : 59B67A61
+      SHA-1   : 60ce83941813eb370e687baec9f30a53e3c17dfe
+
+  Abra a ROM no emulador. A tela-título deve mostrar "Dragão das Sombras".
+
+  Saves: o uso de um save (.sav) da versão americana não foi testado. Se for
+  tentar, guarde uma cópia antes. Estados salvos do emulador, feitos em
+  outra ROM, não servem.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  5.1 Regras gerais
+
+    - Japonês e inglês foram lidos lado a lado. O japonês decide os fatos; a
+      forma da fala e o humor seguem também o inglês, quando ele não
+      contradiz o original.
+    - Nomes de personagens e de lugares seguem a grafia ocidental da série.
+    - As armas que existem no Fire Emblem Heroes, o único jogo da série com
+      tradução oficial em português do Brasil, seguem o nome dele.
+
+  5.2 Vozes que mudam em relação ao inglês
+
+    Athena ................ No inglês ela fala com sotaque cômico. No japonês,
+                            não: usa frases curtas e secas e diz o próprio
+                            nome no lugar de "eu". Seguimos o japonês.
+    Tiki .................. "Ban-Ban" virou "vovô". Marth é "maninho", porque
+                            em japonês ela o chama de irmão mais velho.
+    Jake .................. Na loja secreta, cochicha na língua do pê.
+
+  5.3 Onde os originais discordam
+
+    - Capítulo 8: as fortalezas ficam ao norte, como no inglês e no mapa. O
+      japonês diz oeste.
+    - Prólogo: Marth é da Casa de Altea. Uma fala dos dois originais diz
+      Archanea, que é a casa de Nyna.
+    - Os títulos dos capítulos 22, "Cavaleiros do Céu", e 6x, "Em Meio à
+      Guerra", seguem o japonês.
+
+  5.4 Classes
+
+    O jogo tinha um nome só para homens e mulheres. Agora são Arqueira,
+    Atiradora, Cavaleira, Maga, Mestra Esp., Paladina, Sábia e Sacerdotisa
+    quando a personagem é mulher.
+
+  5.5 Siglas e menus
+
+    A tela é pequena e várias palavras precisaram de abreviação: PV (pontos
+    de vida), For, Mag, Hab, Vel, Sor, Def, Res, Mov, Alc, Atq, Prec, Esq,
+    Crít e Nv. Nomes longos também são abreviados: "Esp. ferro",
+    "Cav. Pégaso".
+
+  5.6 O que fica como no original
+
+    - O logo FIRE EMBLEM, o aviso de classificação, "Nintendo WFC" e os
+      créditos da equipe.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - O jogo ainda não foi zerado do começo ao fim com a tradução nem testado
+    em um DS de verdade.
+  - As telas de conexão foram traduzidas, mas não vistas em funcionamento.
+    O serviço on-line oficial do DS foi encerrado em 2014.
+
+  Qualquer bug, texto cortado ou travamento, é só avisar em
+  https://github.com/setor16ptbr/fire-emblem-dragao-das-sombras-ptbr/issues
+  e contar:
+    - onde estava e o que fez antes;
+    - se puder, um print e o save (.sav) ou o estado salvo do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  - O texto fica em 46 arquivos comprimidos (LZ10). Eles foram extraídos,
+    traduzidos e montados de novo no mesmo formato.
+  - A ROM traduzida tem o mesmo tamanho da original.
+  - Os nomes femininos das classes são textos novos, ligados aos registros
+    que o jogo já tinha para cada personagem.
+  - Um programa confere a largura de cada linha contra o espaço da tela em
+    que ela aparece.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de IA, sob direção e revisão humana. A
+  divisão de trabalho foi esta:
+
+  Claude (Anthropic)
+    - Tradução e revisão do texto com japonês, inglês e português lado a
+      lado.
+    - Gráficos montados com as letras originais do jogo, ferramentas,
+      montagem do patch e testes em emulador.
+
+  Direção e revisão humana (Epion, Setor 16)
+    - Decisões de nomes, tom e tratamento, revisão do texto e testes
+      jogando.
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Epion ........ tradução, direção do projeto, revisão, decisões de
+                   nomes e testes
+
+  REFERÊNCIAS
+
+    Eebit ........ descompilação da versão americana (fe11-us), usada para
+                   entender o jogo. O patch não usa código dela.
+    Language of the Emblem, Pegasus Knight e Fire Emblem Wiki
+                   roteiros do jogo original, usados para comparação
+
+  FERRAMENTAS
+
+    melonDS, ndspy e translate-retro-game
+
+  AGRADECIMENTOS
+
+    Intelligent Systems e Nintendo ............. pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v0.9.0 (24/12/2026)
+    - Primeira versão. Todo o texto e os gráficos com texto em português;
+      fonte com ã, õ, Ã e Õ.
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a
+  Nintendo ou a Intelligent Systems. Fire Emblem e todo o conteúdo do jogo
+  pertencem aos seus donos.
+
+  Este pacote contém só o patch: nenhuma ROM. Não pedimos nem distribuímos
+  ROMs. Use o patch com um cartucho que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
