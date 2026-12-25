@@ -59,7 +59,7 @@
     - prólogo, capítulos, capítulos extras, casas, lojas e finais dos
       personagens;
     - tutoriais, menus, itens, armas, magias, classes e descrições;
-    - os gráficos com texto, em 502 arquivos: tela-título, menus, títulos
+    - os gráficos com texto, em 503 arquivos: tela-título, menus, títulos
       de capítulo, faixas de turno, combate, "Novo nível!", apresentação
       das classes, cartões do Guia, conexão, Fim de Jogo e Fim.
 
@@ -105,10 +105,11 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 67.108.864 bytes
-      CRC32   : 59B67A61
-      SHA-1   : 60ce83941813eb370e687baec9f30a53e3c17dfe
+      CRC32   : 2BB83869
+      SHA-1   : cbfa7116e2ffc48d8905d7aa7a893171c8064b31
 
-  Abra a ROM no emulador. A tela-título deve mostrar "Dragão das Sombras".
+  Abra a ROM no emulador. A tela-título deve mostrar "Dragão das Sombras"
+  e, embaixo, "Tradução: Setor 16".
 
   Saves: o uso de um save (.sav) da versão americana não foi testado. Se for
   tentar, guarde uma cópia antes. Estados salvos do emulador, feitos em

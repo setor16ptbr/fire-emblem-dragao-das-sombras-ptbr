@@ -22,7 +22,7 @@ prints. Nenhuma ROM é distribuída: você aplica o patch na sua própria ROM am
   lojas, finais, tutoriais, menus, itens, armas, classes e descrições.
 - O texto foi conferido contra o japonês e o inglês, com o roteiro do jogo original de
   Famicom como apoio.
-- Gráficos com texto, 502 arquivos: tela-título, menus, títulos de capítulo, faixas de
+- Gráficos com texto, 503 arquivos: tela-título, menus, títulos de capítulo, faixas de
   turno, combate, "Novo nível!", apresentação das classes, cartões do Guia, conexão,
   Fim de Jogo e Fim.
 - A fonte ganhou ã, õ, Ã e Õ, que o jogo não tinha.
@@ -51,7 +51,7 @@ Você precisa da ROM americana **Fire Emblem: Shadow Dragon (USA)**, sem nenhum 
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.nds`, 67.108.864 bytes) | `FED8157C` | `7b7b307ef819ac31a7b71aed2e8e47ff23c1765e` |
-| Traduzida v0.9.0 (67.108.864 bytes) | `59B67A61` | `60ce83941813eb370e687baec9f30a53e3c17dfe` |
+| Traduzida v0.9.0 (67.108.864 bytes) | `2BB83869` | `cbfa7116e2ffc48d8905d7aa7a893171c8064b31` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. As ROMs europeia e japonesa **não** servem. O passo a
