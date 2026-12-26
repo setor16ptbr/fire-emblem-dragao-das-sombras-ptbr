@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## v0.9.2 (26/12/2026)
+
+- As quatro barras de ouro agora se chamam "Barra ouro" P, M, G e GG, com o mesmo nome
+  do Fire Emblem: Novo Mistério do Emblema.
+
 ## v0.9.1 (26/12/2026)
 
 - O texto inteiro foi relido ao lado do japonês. 26 falas, narrações e finais foram
