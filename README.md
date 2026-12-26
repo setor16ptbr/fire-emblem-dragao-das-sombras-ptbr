@@ -51,7 +51,7 @@ Você precisa da ROM americana **Fire Emblem: Shadow Dragon (USA)**, sem nenhum 
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.nds`, 67.108.864 bytes) | `FED8157C` | `7b7b307ef819ac31a7b71aed2e8e47ff23c1765e` |
-| Traduzida v0.9.0 (67.108.864 bytes) | `2BB83869` | `cbfa7116e2ffc48d8905d7aa7a893171c8064b31` |
+| Traduzida v0.9.1 (67.108.864 bytes) | `F164DEE2` | `ab0c24a47b48fd54d37d9c091e329cc6d7c18653` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. As ROMs europeia e japonesa **não** servem. O passo a

@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## v0.9.1 (26/12/2026)
+
+- O texto inteiro foi relido ao lado do japonês. 26 falas, narrações e finais foram
+  corrigidos: frases que diziam outra coisa e trechos com português truncado.
+- 29 descrições de itens e ajudas, que apareciam cortadas na tela, agora cabem inteiras.
+
 ## v0.9.0 (24/12/2026)
 
 - Primeira versão.
