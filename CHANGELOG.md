@@ -1,5 +1,19 @@
 # Histórico de versões
 
+## v0.9.3 (31/12/2026)
+
+- Avisos de item: o nome saía com artigo em inglês, como em "An Esp. ferro quebrou!".
+- Orbe da terra: o aviso de dano perdia o primeiro algarismo.
+- Apagar Tudo: o aviso saía da caixa.
+- Memórias: títulos compridos saíam cortados à direita e foram encurtados.
+- Partidas entre jogadores, menu Nintendo WFC e teste do microfone: textos cortados
+  ou por cima de outro desenho.
+- Resumo da Campanha: a linha de turnos e tempo estava em inglês.
+- 27 trechos de falas, narração e finais foram corrigidos na comparação com o japonês
+  e no padrão de tratamento.
+- Boah agora é sempre Sacerdote, e não Bispo. Wendell é sacerdote, e não pontífice.
+- A placa "Aldeão", que também aparecia em mulheres, agora é "Habitante".
+
 ## v0.9.2 (26/12/2026)
 
 - As quatro barras de ouro agora se chamam "Barra ouro" P, M, G e GG, com o mesmo nome
