@@ -14,8 +14,8 @@
                      FIRE EMBLEM: DRAGÃO DAS SOMBRAS
                        Fire Emblem: Shadow Dragon
                     tradução para o português do Brasil
-                              versão 0.9.3
-                         31 de dezembro de 2026
+                              versão 1.0
+                         1 de janeiro de 2027
 
 ================================================================================
  ÍNDICE
@@ -94,7 +94,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem - Shadow Dragon (USA) [PT-BR v0.9.3] (Setor 16).bps
+  Arquivo: Fire Emblem - Shadow Dragon (USA) [PT-BR v1.0] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -105,15 +105,16 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 67.108.864 bytes
-      CRC32   : 30C43920
-      SHA-1   : 4f5a897811031598dfba1111baf9bb0bce156894
+      CRC32   : AE8840A3
+      SHA-1   : d7ef8af1c5b4373b04206bbb71855517767bec0e
 
   Abra a ROM no emulador. A tela-título deve mostrar "Dragão das Sombras"
   e, embaixo, "Tradução: Setor 16".
 
-  Saves: o uso de um save (.sav) da versão americana não foi testado. Se for
-  tentar, guarde uma cópia antes. Estados salvos do emulador, feitos em
-  outra ROM, não servem.
+  Saves: um save (.sav) da v0.9.3 e um da versão americana, os dois do
+  começo do jogo, abriram nesta versão no emulador melonDS. Saves mais
+  adiantados não foram testados: guarde uma cópia do seu antes. Estados
+  salvos do emulador, feitos em outra ROM, não servem.
 
 ================================================================================
  5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
@@ -242,6 +243,16 @@
  10. HISTÓRICO DE VERSÕES
 ================================================================================
 
+  v1.0 (01/01/2027)
+    - O objeto da história agora se chama "Emblema de Fogo", e, sozinho,
+      "o Emblema". A troca vale para as falas, o menu de itens ("Emb.
+      Fogo"), o título do capítulo 6 e o cartão de abertura dele. Fire
+      Emblem continua no nome da série.
+    - Nomes e falas passaram pela mesma conferência dos nossos outros
+      Fire Emblem.
+    - A versão passa a 1.0, mas o jogo ainda não foi zerado com a tradução
+      nem testado em um DS de verdade.
+
   v0.9.3 (31/12/2026)
     - Avisos de item: o nome saía com artigo em inglês, como em "An Esp.
       ferro quebrou!".
@@ -289,5 +300,5 @@
   LEIAME. Não venda.
 
 ================================================================================
-                              Setor 16 · 2026
+                              Setor 16 · 2027
 ================================================================================

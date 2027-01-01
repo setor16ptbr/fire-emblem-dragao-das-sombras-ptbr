@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## v1.0 (01/01/2027)
+
+- O objeto da história agora se chama "Emblema de Fogo", e, sozinho, "o Emblema". A troca
+  vale para as falas, o menu de itens ("Emb. Fogo"), o título do capítulo 6 e o cartão de
+  abertura dele. Fire Emblem continua no nome da série.
+- Nomes e falas passaram pela mesma conferência dos nossos outros Fire Emblem.
+- A versão passa a 1.0, mas o jogo ainda não foi zerado com a tradução nem testado em um
+  DS de verdade.
+
 ## v0.9.3 (31/12/2026)
 
 - Avisos de item: o nome saía com artigo em inglês, como em "An Esp. ferro quebrou!".
